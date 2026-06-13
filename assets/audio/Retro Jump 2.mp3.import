@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cw6t2cywu7wm"
+path="res://.godot/imported/Retro Jump 2.mp3-39fc311fc5a7ae131c810b6e3467e6c8.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/Retro Jump 2.mp3"
+dest_files=["res://.godot/imported/Retro Jump 2.mp3-39fc311fc5a7ae131c810b6e3467e6c8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

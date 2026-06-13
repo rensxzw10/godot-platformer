@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dk6nl1dm3heqt"
+path="res://.godot/imported/Masc Multi Jump 3.mp3-5d22a25cc910ca80deda1d84e5ab95b3.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/Masc Multi Jump 3.mp3"
+dest_files=["res://.godot/imported/Masc Multi Jump 3.mp3-5d22a25cc910ca80deda1d84e5ab95b3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

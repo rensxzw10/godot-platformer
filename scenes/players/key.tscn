@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c301n7w87pffj"]
+
+[ext_resource type="Texture2D" uid="uid://crm1x7ck8pi4h" path="res://assets/ui_assets/Icons/SVG/Icon_Small_Key.svg" id="1_ovicr"]
+[ext_resource type="Script" uid="uid://4c37s15vojqg" path="res://scenes/players/key.gd" id="1_rv6jj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rv6jj"]
+radius = 3.5673735
+height = 14.137945
+
+[node name="key" type="Area2D" unique_id=1023608514 groups=["key"]]
+script = ExtResource("1_rv6jj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1880298731]
+position = Vector2(1.8750004, 1.2500004)
+scale = Vector2(0.075806454, 0.083333336)
+texture = ExtResource("1_ovicr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=512429350]
+position = Vector2(2, 1)
+rotation = 0.7610505
+shape = SubResource("CapsuleShape2D_rv6jj")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

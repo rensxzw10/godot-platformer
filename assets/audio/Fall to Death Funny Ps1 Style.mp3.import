@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://w0e8axrk4gn7"
+path="res://.godot/imported/Fall to Death Funny Ps1 Style.mp3-1a2a0dd931135e0e35de51f37b04307e.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/Fall to Death Funny Ps1 Style.mp3"
+dest_files=["res://.godot/imported/Fall to Death Funny Ps1 Style.mp3-1a2a0dd931135e0e35de51f37b04307e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

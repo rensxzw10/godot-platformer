@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://3hc1nldgktxn"
+path="res://.godot/imported/Fem Jump 1.mp3-56c2eebb7b1d2e0be7ed2c04ee7a05a2.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/Fem Jump 1.mp3"
+dest_files=["res://.godot/imported/Fem Jump 1.mp3-56c2eebb7b1d2e0be7ed2c04ee7a05a2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

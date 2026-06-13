@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5bebkbvnrqfb"
+path="res://.godot/imported/Masc Land.mp3-93ae2b23eeaa7bd16796f6f6fe9bf69c.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/Masc Land.mp3"
+dest_files=["res://.godot/imported/Masc Land.mp3-93ae2b23eeaa7bd16796f6f6fe9bf69c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

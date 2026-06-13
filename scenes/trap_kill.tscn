@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://wsbwlijhgfaa"]
+
+[ext_resource type="Script" uid="uid://bxvpnt5nukfyo" path="res://scenes/killzone.gd" id="1_60th5"]
+[ext_resource type="Texture2D" uid="uid://gvqftet4d7uo" path="res://assets/level 2 assets/Idle.png" id="2_dq6lu"]
+
+[node name="killzone" type="Area2D" unique_id=608738130 groups=["killzone"]]
+script = ExtResource("1_60th5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1486063191]
+position = Vector2(0, -8)
+texture = ExtResource("2_dq6lu")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=354217340]
+polygon = PackedVector2Array(-4, -7, -5, -7, -5, -6, -6, -6, -6, -4, -7, -4, -7, -2, -8, -2, -8, 0, 0, 0, 7, 0, 7, -2, 6, -2, 6, -4, 5, -4, 5, -6, 4, -6, 4, -7, 3, -7, 3, -6, 2, -6, 2, -4, 1, -4, 1, -2, 0, -2, -1, -2, -2, -2, -2, -4, -3, -4, -3, -6, -4, -6)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

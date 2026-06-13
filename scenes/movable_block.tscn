@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c5vnejx03qnie"]
+
+[ext_resource type="Script" uid="uid://bcnychink80gq" path="res://scenes/movable_block.gd" id="1_63tbu"]
+[ext_resource type="Texture2D" uid="uid://bxkvfbo75qemk" path="res://assets/level 2 assets/Objects/Crate.png" id="2_63tbu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1gbuc"]
+size = Vector2(20, 22)
+
+[node name="movable_block" type="RigidBody2D" unique_id=2017518074 groups=["pushable"]]
+script = ExtResource("1_63tbu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1550967473]
+texture_filter = 1
+position = Vector2(0, 2.7418137e-06)
+scale = Vector2(0.18867925, 0.20754713)
+texture = ExtResource("2_63tbu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1753922053]
+shape = SubResource("RectangleShape2D_1gbuc")

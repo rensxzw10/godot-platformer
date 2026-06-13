@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://td807ygggksq"]
+
+[ext_resource type="Script" uid="uid://c1pqrih6ixkex" path="res://scenes/ui/game_start_menu.gd" id="1_vy5q2"]
+[ext_resource type="Texture2D" uid="uid://drromslcuvkh0" path="res://assets/background/Free-Sky-with-Clouds-Background-Pixel-Art2_cropped.jpg" id="2_vy5q2"]
+[ext_resource type="FontFile" uid="uid://cbcccmfybe5f3" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="3_me3qw"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xh2nd"]
+texture = ExtResource("2_vy5q2")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x2yvf"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.20392157)
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[node name="main_menu" type="Control" unique_id=675861641]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vy5q2")
+
+[node name="Panel" type="Panel" parent="." unique_id=991383992]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_xh2nd")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=809519504]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -162.0
+offset_top = -100.0
+offset_right = 163.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 9
+
+[node name="START GAME" type="Button" parent="VBoxContainer" unique_id=1765678664]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8509804, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1779716, 0.8571653, 0.85487926, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "START GAME"
+
+[node name="STORY MODE" type="Button" parent="VBoxContainer" unique_id=1012501057]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8509804, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1764706, 0.85882354, 0.85490197, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "TUTORIAL"
+
+[node name="QUIT" type="Button" parent="VBoxContainer" unique_id=776272179]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1764706, 0.85882354, 0.85490197, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "QUIT"
+
+[node name="Label" type="Label" parent="." unique_id=1376446289]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -153.0
+offset_top = -197.0
+offset_right = 147.0
+offset_bottom = -126.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 7
+theme_override_fonts/font = ExtResource("3_me3qw")
+theme_override_font_sizes/font_size = 50
+text = "REXSCAPE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/START GAME" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/STORY MODE" to="." method="_on_story_mode_pressed"]
+[connection signal="pressed" from="VBoxContainer/QUIT" to="." method="_on_quit_pressed"]

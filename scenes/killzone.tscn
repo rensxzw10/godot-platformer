@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ct8gj42ot46ox"]
+
+[ext_resource type="Script" uid="uid://bxvpnt5nukfyo" path="res://scenes/killzone.gd" id="1_xlapc"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_xlapc"]
+
+[node name="killzone" type="Area2D" unique_id=608738130 groups=["killzone"]]
+script = ExtResource("1_xlapc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1651018808]
+position = Vector2(3, 31)
+scale = Vector2(0.3599996, 1)
+shape = SubResource("WorldBoundaryShape2D_xlapc")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

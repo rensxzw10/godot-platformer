@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://s6tvmppggj4e"]
+
+[ext_resource type="Script" uid="uid://fkhf0q47gdl4" path="res://scenes/ui/main_menu.gd" id="1_1g8jr"]
+[ext_resource type="Texture2D" uid="uid://cyyyxtrawxfgj" path="res://assets/background/Screenshot 2026-04-25 151250.png" id="1_fe2o3"]
+[ext_resource type="FontFile" uid="uid://cbcccmfybe5f3" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_1g8jr"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m1kxf"]
+texture = ExtResource("1_fe2o3")
+modulate_color = Color(0.573792, 0.5737919, 0.5737919, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x2yvf"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.20392157)
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uhagc"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.20392157)
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[node name="main_menu" type="Control" unique_id=675861641]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1g8jr")
+
+[node name="Panel" type="Panel" parent="." unique_id=991383992]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_m1kxf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=809519504]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -162.0
+offset_top = -100.0
+offset_right = 153.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 9
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1012501057]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8509804, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1764706, 0.85882354, 0.85490197, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "LEVEL 1"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1765678664]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8509804, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1779716, 0.8571653, 0.85487926, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "LEVEL 2"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=776272179]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8509804, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1764706, 0.85882354, 0.85490197, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "LEVEL 3"
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=192651669]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8509804, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1764706, 0.85882354, 0.85490197, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_uhagc")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "LEVEL 4"
+
+[node name="Button5" type="Button" parent="VBoxContainer" unique_id=1676718215]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8509804, 0.2509804, 1)
+theme_override_colors/font_hover_color = Color(0.1764706, 0.85882354, 0.85490197, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8538241, 0.94899124, 0.29523167, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x2yvf")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2yvf")
+text = "LEVEL 5"
+
+[node name="Label" type="Label" parent="." unique_id=1376446289]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -153.0
+offset_top = -197.0
+offset_right = 147.0
+offset_bottom = -126.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 7
+theme_override_fonts/font = ExtResource("2_1g8jr")
+theme_override_font_sizes/font_size = 50
+text = "LEVELS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button5" to="." method="_on_button_5_pressed"]
